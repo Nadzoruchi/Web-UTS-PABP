@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HAMBURGER */
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+    color: white;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-direction: column;
+    display: none;
+    margin-top: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+}
+
+/* =====================
+   RESPONSIVE MOBILE
+===================== */
+
+@media (max-width: 768px) {
+  header {
+    padding: 15px 20px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .logo {
+    margin-bottom: 10px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav ul li {
+    margin: 8px 0;
+  }
+
+  /* HERO */
+
+  .hero {
+    height: 70vh;
+    padding: 20px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .hero-content {
+    padding: 25px;
+  }
+
+  /* SECTION */
+
+  .section {
+    padding: 60px 20px;
+  }
+
+  .section h2 {
+    font-size: 24px;
+  }
+
+  /* GRID JADI 1 KOLOM */
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* CARD IMAGE */
+
+  .card img {
+    height: 180px;
+  }
+
+  /* UNIVERSITAS CARD */
+
+  .large img {
+    height: 200px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
+
+body {
+  background: #0b0f1a;
+  color: white;
+}
+
+nav img {
+  width: 50px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header {
+  background: #111827;
+  padding: 15px 60px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  font-size: 20px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  height: 90vh;
+
+  background-image: url("https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.hero h2 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.section {
+  padding: 80px 10%;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #111827;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 15px;
+}
+
+.card p {
+  padding: 0 15px 20px;
+  font-size: 14px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.large img {
+  height: 250px;
+}
+
+footer {
+  background: #111827;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
